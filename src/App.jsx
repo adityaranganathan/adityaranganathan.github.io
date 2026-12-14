@@ -1,57 +1,55 @@
-import { Heading, Icon, Text, HStack, VStack, Box, Flex, Spacer, Link } from '@chakra-ui/react';
-import { FaGithub, FaLinkedin, FaFile } from "react-icons/fa";
+import React from 'react'
+import { FaGithub, FaLinkedin } from 'react-icons/fa/index.js'
+import { FiMapPin } from 'react-icons/fi/index.js'
+import { Entry } from './components/ProjectCard.jsx'
+import { projects, work } from './data.js'
 
-import { DisplayCard } from './components/ProjectCard.jsx';
-import { projects, work } from './data.js';
+function Profiles() {
+  return (
+    <nav aria-label="Profiles">
+      <a href="https://github.com/adityaranganathan">
+        <FaGithub aria-hidden="true" />GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/adityaranganathan/">
+        <FaLinkedin aria-hidden="true" />LinkedIn
+      </a>
+    </nav>
+  )
+}
 
-const styles = {
-    app: {
-        height: "100vh",
-        width: "100vw",
-        overlay: "hidden",
-        alignItems: "center",
-        justifyContent: "center",
-        gap: "150px"
-    },
-    section: {
-        height: "80vh",
-        width: "35vw",
-        alignItems: 'flex-start',
-    },
-    iconSize: "2rem",
+function Section({ title, items }) {
+  const id = title.toLowerCase()
+  return (
+    <section aria-labelledby={id}>
+      <h2 id={id}>{title}</h2>
+      <ul>{items.map(item => <Entry key={item.title} item={item} />)}</ul>
+    </section>
+  )
 }
 
 export default function App() {
-    return (
-        <Flex bgColor="brand.1" style={styles.app}>
-            <VStack style={styles.section}>
-                <Box>
-                    <Heading fontSize='5xl' fontWeight="400">Aditya Ranganathan</Heading>
-                    <Text fontSize='2xl' fontWeight="200">Software Engineer</Text>
-                </Box>
-                <Spacer />
-                <HStack spacing="30px" >
-                    <Link href="https://github.com/adityaranganathan" isExternal _hover={{ transform: "scale(1.2)" }} >
-                        <Icon as={FaGithub} boxSize={styles.iconSize} />
-                    </Link>
-                    <Link href="https://www.linkedin.com/in/adityaranganathan" isExternal _hover={{ transform: "scale(1.2)" }} >
-                        <Icon as={FaLinkedin} boxSize={styles.iconSize} />
-                    </Link>
-                    <Link href="Resume2023.pdf" target="_blank" isExterna _hover={{ transform: "scale(1.2)" }} >
-                        <Icon as={FaFile} boxSize={styles.iconSize} />
-                    </Link>
-                </HStack>
-            </VStack>
-
-            <VStack spacing="10px" style={styles.section}>
-                <Text fontSize='xl'>WORK</Text>
-                <DisplayCard content={work[0]}></DisplayCard>
-                <DisplayCard content={work[1]}></DisplayCard>
-
-                <Text pt="20px" fontSize='xl'>PROJECTS</Text>
-                <DisplayCard content={projects[0]}></DisplayCard>
-                <DisplayCard content={projects[1]}></DisplayCard>
-            </VStack>
-        </Flex>
-    );
+  return (
+    <>
+      <header>
+        <span className="location"><FiMapPin aria-hidden="true" />Hamburg, Germany</span>
+        <Profiles />
+      </header>
+      <main>
+        <div className="intro">
+          <div className="bio">
+            <h1>Aditya <br />Ranganathan</h1>
+            <p className="position">Senior Backend Engineer</p>
+            <p>I build real-time bidding systems and ML infrastructure at adjoe, mostly in Go.</p>
+          </div>
+          <img className="harbour" src="/hamburg.svg" width="640" height="390" alt="" />
+        </div>
+        <Section title="Work" items={work} />
+        <Section title="Projects" items={projects} />
+      </main>
+      <footer>
+        <span>Aditya Ranganathan</span>
+        <Profiles />
+      </footer>
+    </>
+  )
 }

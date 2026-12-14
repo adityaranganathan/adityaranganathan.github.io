@@ -1,33 +1,44 @@
 export const work = [
-    {
-        title: "Backend Engineer at Lean Station",
-        year: "2020-Present",
-        description: "Used Golang and gokit to develop and maintain RESTful microservices. Developed BDD tests and scenarios using ginkgo, gomega, and mockery. Managed service deployment using Docker, Ansible and Terraform.",
-        tags: ["Golang", "REST API", "AWS", "Ansible", "Terraform"],
-        url: "https://leanstation.com"
-    },
-    {
-        title: "Solution Developer at Tata Technologies",
-        year: "2018-2020",
-        description: "Contributed to the deployment, maintenance, and upgrading of Siemens PLM Teamcenter for Fiat Chrysler Automobiles. Developed test suites with Selenium and Python to automate daily testing, saving significant time and improving efficiency.",
-        tags: ["Python", "Selenium"],
-        url: "https://www.tatatechnologies.com/in"
-    },
+  {
+    title: 'adjoe',
+    role: 'Senior Go Developer',
+    dates: '2023 – present',
+    description: 'Migrated our bidding models to KServe on Amazon EKS without downtime. Built a Go dashboard that shows engineers where AI coding agents need their input.',
+  },
+  {
+    title: 'Lean Station',
+    role: 'Backend Engineer',
+    dates: '2020 – 2023',
+    description: 'Built Go services for construction planning using PostgreSQL and Amazon SQS. Managed AWS infrastructure with Terraform and Ansible.',
+  },
+  {
+    title: 'Tata Technologies',
+    role: 'Solution Developer',
+    dates: '2018 – 2020',
+    description: 'Joined as a graduate trainee. Automated tests with Python and Selenium and helped move Siemens Teamcenter to a high-availability setup.',
+  },
+  {
+    title: 'Flux Auto',
+    role: 'Machine Learning Intern',
+    dates: '2017 – 2018',
+    description: 'Analyzed data with pandas and trained neural networks in Python using Keras.',
+  },
 ]
 
 export const projects = [
-    {
-        title: "System Designer",
-        year: "2023",
-        description: "Interactive load balancing simulation built with React.js and ChakraUI. The backend was developed using Golang, incorporating RESTful API endpoints and real-time metric streaming via WebSockets. Simulation was implemented using goroutines and channels.",
-        tags: ["Golang", "React", "REST API", "WebSocket", "Concurrency"],
-        url: "https://system.aditya-r.com"
-    },
-    {
-        title: "Tiler",
-        year: "2018",
-        description: "Sliding puzzle game written in vanilla Javascript",
-        tags: ["Javascript"],
-        url: "https://aditya-r.com/Tiler"
-    }
+  {
+    title: 'Tutor',
+    note: 'Invite only',
+    description: 'I started Tutor while learning German. It uses flashcards to help you remember a rule, then gives you new sentences to practice it. I set the product direction. AI coding agents wrote the code.',
+  },
+  {
+    title: 'System Designer',
+    url: 'https://github.com/adityaranganathan/systemdesigner',
+    description: 'A simulator that shows how a load balancer distributes requests across servers. A Go backend streams live metrics to a React UI over WebSockets.',
+  },
+  {
+    title: 'Tiler',
+    url: 'https://github.com/adityaranganathan/Tiler',
+    description: 'A sliding tile puzzle written in plain JavaScript.',
+  },
 ]

@@ -1,5 +1,117 @@
-body, html {
-  height: 100vh;
-  width: 100vw;
-  overflow: hidden;
+@font-face {
+  font-family: Lora;
+  src: url('@fontsource-variable/lora/files/lora-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Lexend;
+  src: url('@fontsource-variable/lexend/files/lexend-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #24231f;
+  --body: #45433f;
+  --muted: #65625b;
+  --line: #d7d4cb;
+  --accent: #9f3c21;
+  font: 350 100%/1.65 Lexend, system-ui, sans-serif;
+  color: var(--ink);
+  background: #faf8f3;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, ul, p { margin: 0; }
+#root { width: min(86%, 66rem); margin: auto; }
+a { color: inherit; text-underline-offset: .24em; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+header, footer, nav, nav a, .location, .entry-heading {
+  display: flex;
+  align-items: center;
+}
+header, footer { justify-content: space-between; font-size: .9375rem; }
+header { padding: 1.65rem 0 1.05rem; }
+footer { border-top: 1px solid var(--line); padding: 1.7rem 0 2.4rem; }
+.location, footer span { color: var(--muted); }
+.location, nav a { gap: .45rem; }
+.location svg, nav svg { height: 1.15rem; width: 1.15rem; }
+nav { gap: 1.75rem; }
+nav a { font-weight: 430; min-height: 2.75rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+.intro, section { display: grid; align-items: start; }
+.intro {
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  padding: clamp(2.5rem, 5vw, 4.65rem) 0 clamp(3.5rem, 6vw, 5.3rem);
+}
+h1, h2 { font-family: Lora, Georgia, serif; font-weight: 480; }
+h1 { font-size: clamp(3.3rem, 6vw, 4.8rem); line-height: 1.04; letter-spacing: -.06em; }
+.bio p { max-width: 24em; color: var(--body); font-size: 1.0625rem; line-height: 1.6; }
+.bio .position {
+  color: var(--ink);
+  margin: 1.5rem 0 .45rem;
+  font-weight: 480;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+  font-size: 1.3125rem;
+}
+.harbour { width: 100%; height: auto; display: block; }
+
+section {
+  grid-template-columns: 23% 1fr;
+  padding: 2.6rem 0 3rem;
+  border-top: 1px solid var(--line);
+}
+h2 { line-height: 1.15; font-size: 2.125rem; letter-spacing: -.045em; }
+ul { padding: 0; list-style: none; }
+.entry { padding: .18rem 0 1.7rem; }
+.entry + .entry { padding-top: 1.65rem; border-top: 1px solid #e4e0d7; }
+.entry:last-child { padding-bottom: 0; }
+.entry-heading { align-items: baseline; justify-content: space-between; gap: .5rem; }
+h3 { font-weight: 560; font-size: 1.1875rem; letter-spacing: -.025em; line-height: 1.4; }
+h3 a { text-decoration-color: #9b9385; }
+.role { margin-left: .6rem; font-size: 1rem; letter-spacing: -.01em; font-weight: 380; color: var(--muted); }
+.meta { white-space: nowrap; color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; }
+.entry p { max-width: 44em; color: var(--body); margin: .46rem 0 0; }
+@media (max-width: 63rem) {
+  #root { width: 89%; }
+  section { grid-template-columns: 20% 1fr; }
+  .intro { grid-template-columns: 50% 50%; }
+  .bio p { max-width: 94%; }
+  .role { display: block; margin: .2rem 0 .25rem; }
+}
+@media (max-width: 48rem) {
+  #root { width: min(88%, 35rem); }
+  header, footer { font-size: .875rem; }
+  header { padding: 1rem 0 .25rem; }
+  nav { gap: 1rem; }
+  .location, nav a { gap: .34rem; }
+  .location svg, nav svg { height: 1rem; width: 1rem; }
+  .intro, section { grid-template-columns: 1fr; }
+  .intro { padding: 2rem 0 1.5rem; }
+  h1 { font-size: clamp(2.62rem, 11.6vw, 4rem); }
+  .bio p { font-size: 1rem; max-width: 27em; }
+  .bio .position { margin-top: 1.2rem; font-size: 1.1875rem; }
+  .harbour { width: min(96%, 26rem); margin: 1.1rem auto 0; }
+  section { padding: 1.9rem 0 2.1rem; gap: 1.55rem; }
+  h2 { font-size: 1.875rem; }
+  .entry { padding-bottom: 1.35rem; }
+  .entry + .entry { padding-top: 1.35rem; }
+  footer { padding: 1rem 0 1.65rem; }
+}
+@media (max-width: 26rem) {
+  nav { gap: .85rem; }
+  nav svg { display: none; }
+  .meta { font-size: .8125rem; }
+  footer { flex-wrap: wrap; column-gap: .6rem; }
+}
+@media (max-width: 22rem) {
+  header { flex-wrap: wrap; column-gap: .4rem; }
+  header, footer { font-size: .8125rem; }
+  .entry-heading { flex-wrap: wrap; gap: 0 .5rem; }
 }
