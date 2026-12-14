@@ -28,17 +28,13 @@ export const work = [
 export const projects = [
   {
     title: 'Tutor',
+    url: 'https://tutor.aditya-r.com/',
     note: 'Invite only',
-    description: 'I started Tutor while learning German. It uses flashcards to help you remember a rule, then gives you new sentences to practice it. I set the product direction. AI coding agents wrote the code.',
+    description: 'I started Tutor while learning German. I wanted something that could teach me a concept, remember what I struggled with and test me on it a week later.',
   },
   {
     title: 'System Designer',
     url: 'https://github.com/adityaranganathan/systemdesigner',
-    description: 'A simulator that shows how a load balancer distributes requests across servers. A Go backend streams live metrics to a React UI over WebSockets.',
-  },
-  {
-    title: 'Tiler',
-    url: 'https://github.com/adityaranganathan/Tiler',
-    description: 'A sliding tile puzzle written in plain JavaScript.',
+    description: 'A simulator for visualising how requests move through a system. Written in Go and React, with live metrics streamed over WebSockets.',
   },
 ]
