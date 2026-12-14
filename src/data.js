@@ -34,7 +34,8 @@ export const projects = [
   },
   {
     title: 'System Designer',
-    url: 'https://github.com/adityaranganathan/systemdesigner',
+    url: 'https://system.aditya-r.com/',
+    repoUrl: 'https://github.com/adityaranganathan/systemdesigner',
     description: 'A simulator for visualising how requests move through a system. Written in Go and React, with live metrics streamed over WebSockets.',
   },
 ]
