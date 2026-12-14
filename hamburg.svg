@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390">
+  <title>Hamburg harbour</title>
+  <desc>A ferry passes the Elbphilharmonie and the cranes on the Elbe at sunset.</desc>
+  <defs>
+    <pattern id="brick" width="9" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 1H9 M0 5H9 M2 1V5 M7 5V9" stroke="#413d35" stroke-width=".65"/>
+    </pattern>
+    <pattern id="hatch" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 6L5 0M-4 6L1 0" fill="none" stroke="#282720" stroke-width=".82"/>
+    </pattern>
+    <pattern id="glass" x="0" y="0" width="11" height="12" patternUnits="userSpaceOnUse" patternTransform="skewY(5)">
+      <path d="M0 0H11 M1 0V12 M2.8 0V12" stroke="#302e28" stroke-width=".82"/>
+      <path d="M4 3q2 6 5 0M4 8l5-3" stroke="#302e28" fill="none" stroke-width=".9"/>
+    </pattern>
+    <pattern id="panes" width="7" height="10" patternUnits="userSpaceOnUse" patternTransform="skewY(-12)">
+      <path d="M0 0H7M1 0V10M3 0V10M5 4V8" stroke="#2f2c26" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".65" fill="#faf8f3"/>
+      <circle cx="5" cy="6" r=".47" fill="#faf8f3"/>
+    </pattern>
+    <pattern id="smallwindows" width="7" height="9" patternUnits="userSpaceOnUse">
+      <path d="M3 1v5" stroke="#282620" stroke-width="2.7"/>
+    </pattern>
+    <g id="crane" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-36 0h8l20-45h15L27 0h8L15-61h-29Z" fill="#39372f"/>
+      <path d="M-28-15h55M-26-19h52M-15-58h29M-29-12l40-39M27-12l-38-39M-26-14l-2 12M26-14l2 12" stroke-width="1.9"/>
+      <path d="M-21-66h39v6h-39zM-12-66l2-22H9l4 22Z" fill="#282620"/>
+      <path d="M-10-87l-12-41L-2-91h10l24-16-16 21-1 15h-23Z" fill="#faf8f3" stroke-width="2.4"/>
+      <path d="M7-85l-60-68-8-4 62 79Z" fill="url(#hatch)" stroke-width="2"/>
+      <path d="M-53-153l31 25L32-107M-58-154l36 26 17 51M-22-128l31 44M27-101L6-78M-59-154v62M-55-154l-2 62" stroke-width="1.25"/>
+      <path d="M-18-71h42v-11H-7v-11h-8v13h-3zM-62-92h6l-3 6Z" fill="#282620"/>
+      <path d="M-5-87h12v8H-5z" fill="#faf8f3"/>
+      <path d="M-59-86q0 6 2 3M-16-91v6M3-85v5"/>
+    </g>
+    <g id="house">
+      <path d="M0 0v-32l13-10 13 10V0Z" fill="#faf8f3"/>
+      <path d="M1-30h24v30H1Z" stroke="none" fill="url(#smallwindows)"/>
+      <path d="M-1-31l14-12 14 12H-1" fill="#34312a"/>
+      <path d="M24 0v-30M-1-9h28M-1-19h28"/>
+    </g>
+    <g id="waves" stroke-linecap="round" stroke-width="1.3">
+      <path d="M0 0h18m5 0h32m8 0h5m8 0h44M18 5h20m10 0h36m6 0h19M9 10h11m7 0h29m10 0h9m8 0h10m5 0h27M30 15h15m17 0h39M18 20h57m5 0h16M49 25h23m8 0h31M33 30h18m11 0h26"/>
+    </g>
+    <g id="bird" fill="none" stroke="#292720" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1">
+      <path d="M0 1Q7-1 13 7Q16 0 25-2"/>
+    </g>
+  </defs>
+
+  <circle cx="452" cy="118" r="79" fill="#da6841"/>
+  <circle cx="452" cy="118" r="79" fill="url(#dots)"/>
+  <use href="#bird" transform="translate(130 86) rotate(-8) scale(.8)"/>
+  <use href="#bird" transform="translate(163 65) rotate(7) scale(1.05)"/>
+  <use href="#bird" transform="translate(203 85) rotate(-5) scale(.65)"/>
+  <use href="#bird" transform="translate(549 98) rotate(-9) scale(.66)"/>
+  <g stroke="#292720" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- The port and the distant city -->
+    <path d="M18 265h610M45 259v-26h31v-9h24v34m14-6v-36h22v38m-13-38v-29h4v29m39 24v-34h7v31m16 2v-24h19v23m-14-23v-14h7v14" stroke-width="1"/>
+    <path fill="url(#hatch)" d="M46 257v-23h29v-9h23v32m18-40h19v42h-19zm75 30v-30h17v28m401 16v-29h-40v-15h-35v39"/>
+    <path d="M247 243v-26l9-13h12v-19h17v15h9v-7h4v10h33v47Z" fill="#faf8f3"/>
+    <path d="M263 230v-23h49v24Z" fill="url(#smallwindows)"/>
+    <path d="M566 217v-49h4v49m4 0v-37h4v39M582 235v-39h11v40M583 199l5-43 5 43" stroke-width="1"/>
+    <use href="#crane" transform="translate(72 260) scale(.68)"/>
+    <use href="#crane" transform="translate(132 260) scale(1.03)"/>
+    <use href="#crane" transform="translate(167 252) scale(.48)"/>
+    <!-- St Michael's Church -->
+    <g transform="translate(229 256)">
+      <path fill="#faf8f3" d="M-12 0v-74l3-12h18l3 12V0Z"/>
+      <path fill="url(#hatch)" d="M4-75h8V0H4Z"/>
+      <path fill="#2c2922" d="M-14-75l5-12h18l5 12zm3-11q5-7 5-15h12q0 9 5 15zM-8-102q0-6 4-9l4-22 4 22q4 3 4 9Z"/>
+      <path d="M-6-88v-14m4 14v-14m4 14v-14m4 14v-14M-13-56h26m-27-3h28M0-133v-10m-3 5h6M-7-51v32m6-32v32m6-32v32" stroke-width="1.9"/>
+      <circle cx="-3" cy="-66" r="5.8" fill="#2c2922"/>
+      <path stroke="#faf8f3" stroke-width="1" d="M-3-69v3h3"/>
+    </g>
+    <use href="#house" transform="translate(153 266) scale(.88 1.15)"/>
+    <use href="#house" transform="translate(177 266) scale(.9 1.32)"/>
+    <use href="#house" transform="translate(198 266) scale(1 .96)"/>
+    <use href="#house" transform="translate(220 266) scale(1 .78)"/>
+    <use href="#house" transform="translate(246 266) scale(.88 1.29)"/>
+    <use href="#house" transform="translate(268 266) scale(1.4 1.14)"/>
+    <use href="#house" transform="translate(520 265) scale(.9 1.15)"/>
+    <use href="#house" transform="translate(547 265) scale(.75 .9)"/>
+    <use href="#house" transform="translate(566 265) scale(.94 .81)"/>
+    <use href="#house" transform="translate(592 265) scale(.75 .68)"/>
+
+    <!-- Elbphilharmonie, glass facade and brick warehouse -->
+    <path fill="#faf8f3" d="M290 138Q319 147 348 65Q370 149 420 133Q462 115 491 146Q507 157 535 128V261L347 273L290 261Z"/>
+    <path fill="#ddd9cd" d="M290 138Q319 147 348 65L348 202L290 194Z"/>
+    <path fill="url(#panes)" d="M290 138Q319 147 348 65L348 202L290 194Z"/>
+    <path fill="url(#glass)" d="M348 65Q370 149 420 133Q462 115 491 146Q507 157 535 128V195L348 202Z"/>
+    <path d="M290 138Q319 147 348 65Q370 149 420 133Q462 115 491 146Q507 157 535 128M290 143Q319 152 348 70Q370 154 420 138Q462 120 491 151Q507 162 535 133" stroke-width="2"/>
+    <path d="M349 68v132m-57-61v54m240-59v60" stroke-width="2.3"/>
+    <path d="M352 155l13-28m-11 38 12-29m42 45 12-30m-2 30 11-27m65 35 9-24" stroke="#faf8f3" stroke-width="2.9"/>
+    <path d="M290 193l58 6 187-5v7l-187 5-58-6Z" fill="#282620"/>
+    <path d="M290 202l58 7 187-6v57l-187 12-58-11Z" fill="#aaa294"/>
+    <path d="M290 202l58 7 187-6v57l-187 12-58-11Z" fill="url(#brick)"/>
+    <path d="M290 202l58 7v63l-58-11Z" fill="url(#hatch)"/>
+    <path d="M289 202l59 8 187-6M290 252l58 6 187-10m-187-38v60M289 260l59 9 187-10" stroke-width="2"/>
+    <g stroke-width="3.6" stroke-dasharray="1 9">
+      <path d="M355 218l174-5M355 232l174-7M355 245l174-8"/>
+    </g>
+    <g stroke-width="2.5">
+      <path d="M300 211v34m7-32v34m8-33v33m7-33v34m7-33v34m8-33v33M354 195l82-2m24 0 68-2"/>
+      <path d="M372 267q6-23 13-1m18-2q8-21 14-1m26-1q6-17 11-1"/>
+    </g>
+    <path d="M36 257H120v-5h170l58 13 185-8h73v9l-257 10-306-9Z" fill="#34312b"/>
+    <path d="M42 261h78m15-4h104m47 2h30m53 11 151-7m8 0h67" stroke="#faf8f3" stroke-width="1.3"/>
+    <path d="M10 271h232m-202 4h102m16 0h125m84 4 224-8m-39 4h68m-40 4h54"/>
+    <!-- Reflections -->
+    <g opacity=".8">
+      <use href="#waves" transform="translate(34 280) scale(.74 .74)"/>
+      <use href="#waves" transform="translate(109 277) scale(.94 .66)"/>
+      <use href="#waves" transform="translate(185 283) scale(.7 .8)"/>
+      <use href="#waves" transform="translate(275 280) scale(.8 .92)"/>
+      <use href="#waves" transform="translate(331 286) scale(.98 .81)"/>
+      <use href="#waves" transform="translate(435 280) scale(.95 .81)"/>
+      <use href="#waves" transform="translate(520 284) scale(.76 .69)"/>
+      <use href="#waves" transform="translate(306 313) scale(.72 .94)"/>
+      <use href="#waves" transform="translate(385 310) scale(.81 .78)"/>
+    </g>
+    <path stroke="#c75831" d="M423 287h39m11-1h11m-30 6h23m-45 3h43m-24 5h32m-48 5h25m-39 3h52m-43 5h26m-16 6h36m-65 4h30m12 6h16m-42 6h30m-21 6h10m-31 6h17m-3 7h15" stroke-width="2"/>
+    <path d="M42 304h30m8 2h23m210 4h40m-41 22h39m-21 14h33m-81-11h10m65-25h53m-21 31h12m-27 12h26m-65 11h20m3-5h25m95-49h24m-3-10h45m-21 13h13m30-13h24m-165 52h26M84 316h47m-25 12h42m42 12h42m36-8h18"/>
+    <!-- Passenger ferry -->
+    <g transform="translate(113 241)">
+      <path d="M-11 66H-36m16-5h-36m39 8h-50m32-4h-42m194 4h65m-48-6h60M6 80h104m19-3h24M43 85h60M80 90h24"/>
+      <path fill="#faf8f3" d="M4 56l10-25h25V20h48l13 17h17l19 20z"/>
+      <path fill="#2a2823" d="M-7 51l71 3 90-7-21 22-121 2Z"/>
+      <path d="M14 31h72l8 5m-88 1h111l10 12M31 19h59M63 19V-1M56 4h13m-10 5h9M23 31V21m-3 0h9"/>
+      <path fill="#292720" d="M44 24h9v5h-9zm14 0h9v5h-9zm14 0h9v5h-9zM14 42h96v5H14Z"/>
+      <path d="M19 41v8m10-8v8m10-8v8m10-8v8m10-8v8m10-8v8m10-8v8m10-8v8m10-8v8" stroke="#faf8f3" stroke-width="2"/>
+      <path d="M4 59q63 2 136-5" stroke="#faf8f3" stroke-width="1.8"/>
+      <path d="M9 66h119" stroke="#d6643e" stroke-width="3"/>
+      <path d="M-11 73h123m12 0h29M17 76h67m-94 1H6m92 0h21" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
